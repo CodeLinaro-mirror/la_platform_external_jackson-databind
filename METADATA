@@ -10,11 +10,12 @@ third_party {
     type: HOMEPAGE
     value: "https://github.com/FasterXML/jackson-databind"
   }
-  url {
-    type: GIT
+  identifier {
+    type: "Git"
     value: "https://github.com/FasterXML/jackson-databind.git"
+    version: "37ca3bfb6c4fc3cfa3a64a58de85f24b8fcd8423"
+    closest_version: "jackson-databind-2.12.0"
   }
-  version: "2.12"
   last_upgrade_date { year: 2020 month: 8 day: 5 }
   license_type: NOTICE
 }
